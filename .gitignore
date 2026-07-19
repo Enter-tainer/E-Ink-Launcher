@@ -17,3 +17,6 @@ app/release
 # local build / IDE artifacts
 _build.log
 _crash/
+keystore.properties
+*.keystore
+*.jks
